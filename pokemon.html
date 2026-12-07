@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combate Pokemon por Turnos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Encabezado-->
+        <div class="header">
+            <span id="user-info">Entrenador</span>
+            <button id="btn-logout">Cerrar Sesion</button>
+        </div>
+        <!-- Opciones Sala-->
+        <div class="sala-bar">
+            <button id="btn-modo-local">Local (Vs Maquina)</button>
+            <span>|</span>
+            <button id="btn-crear-sala">Crear Sala Online</button>
+            <input type="number" id="input-sala-id" placeholder="Nº de sala">
+            <button id="btn-unirse-sala">Unirse a la Sala</button>
+            <strong id="info-sala">Modo: Local</strong>
+        </div>
+        <!-- Zona de pelea-->
+         <div class="arena">
+            <div class="player-box">
+                <h3>Equipo Jugador 1</h3>
+                <div id="equipo-j1"></div>
+            </div>
+
+            <div class="player-box">
+                <h3>Equipo Jugador 2</h3>
+                <div id="equipo-j2"></div>
+            </div>
+         </div>
+
+        <div class="ataques-panel">
+            <h4 id="titulo-ataques">Elige un ataque:</h4>
+            <div id="botones-ataque" class="botones-ataque"></div>
+        </div>
+        
+        <div id="log"></div>
+    </div>
+    <script src="config.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
